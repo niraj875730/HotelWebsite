@@ -33,10 +33,10 @@ function ContactForm() {
         };
 
         emailjs.send(
-            'service_d7qx6ci',
-            'template_4s0i78h',
-            templateParams,
-            'mT4k_tNtGIeBKN2_y'
+                'service_kj4v5xa',
+                'template_unreufz',
+                templateParams,
+                'KBhpSwR4B8rCuBza4'
         ).then((response) => {
             console.log('Email successfully sent:', response.status, response.text);
             setSubmitted(true);
